@@ -1,0 +1,306 @@
+.login-form {
+    margin-top: 89px;
+}
+
+.section-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.search-wrap {
+    display: flex;
+    gap: 19px;
+}
+
+.store-main {
+    margin-top: 107px;
+    width: 100%;
+    max-width: 1220px;
+}
+
+.product-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 21px;
+    width: 30%;
+    border-radius: 16px;
+    background-color: #BFBFBF33;
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    height: 100svh;
+    gap: 5%;
+    /*overflow-y: scroll; ---> PARA COMPORTAMIENTO SI SE QUIEBRA EL ESPACIO */ 
+}
+
+/* -------------------||BODY||------------------- */
+
+.login {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px;
+}
+
+.store {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* -------------------||HEADERS||------------------- */
+
+.header-store {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 0px;
+    width: 100%;
+    max-width: 1320px;
+    height: 100px;
+}
+
+/* -------------------||DIVS||------------------- */
+
+.wrap-form {
+    display: flex;
+    flex-direction: column;
+    width: 316px;
+    gap: 16px;
+}
+
+.wrap-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.wrap-accnew {
+    display: flex;
+    flex-direction: column;
+    width: 316px;
+    gap: 25px;
+}
+
+.div-maintenance {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-wrap {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo--sm .logo-title { /* ">" só aceita o filho direto!! */
+    font-size: 51px;
+    line-height: 51px;
+}
+
+.logo--sm .logo-subtitle { 
+    font-size: 11px;
+}
+
+.logo-wrap-welcome {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.wrap-regist-logout {
+    display: flex;
+    gap: 15px;
+}
+
+.title-search-wrap {
+    display: flex;
+    justify-content: space-between;
+}
+
+.wrap-info-product {
+    width: 355px;
+    height: 439px;
+    border-radius: 16px;
+
+}
+
+.wrap-product-price {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 80%;
+    margin-top: 22px;
+    gap: 17px;
+}
+
+.wrap-buttom-product {
+    display: flex;
+    margin-top: 30px;
+    gap: 57px;
+}
+
+/* -------------------||BUTTOMS||------------------- */
+
+.button-def {
+    height: 40px;
+    font-size: 20px;
+    transition: 400ms;
+    border: 1px solid transparent;
+}
+
+.button-def:hover {
+    border: 1px solid #6C63FF;
+    color: #6C63FF;
+    background-color: transparent;
+}
+
+.button--sm {
+    width: 152px;
+}
+
+.fit-content-button {
+    width: fit-content;
+}
+
+.padding-x-medium {
+    padding: 0px 50px;
+}
+
+.padding-x-sm {
+    padding: 0px 33px;
+}
+
+.red-button {
+    border: 1px solid #EE4C4C;
+    background-color: #EE4C4C;
+}
+
+.red-button:hover {
+    border: 1px solid #EE4C4C;
+    color: #EE4C4C;
+}
+
+/* -------------------||LINKS||------------------- */
+
+.text-forgot {
+    font-size: 12px;
+    text-transform: capitalize;
+    text-decoration: none;
+    color: #BFBFBF;
+}
+
+/* -------------------||TEXTS||------------------- */
+
+.question-account {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 58px;
+    text-transform: capitalize;
+    color: #BFBFBF;
+}
+
+.input-font {
+    font-size: 20px;
+}
+
+.input-store {
+    padding-right: 151px;
+}
+
+.logo-title {
+    font-size: 109px;
+    font-weight: 900;
+    line-height: 97px;
+    color: #FFFFFF;
+}
+
+.logo-subtitle {
+    font-size: 26px;
+    font-weight: 400;
+    color: #BFBFBF;
+}
+
+.text-maintenance {
+    font-size: 50px;
+}
+
+.welcome-message {
+    font-size: 20px;
+    color: #BFBFBF;
+}
+
+.title-store {
+    font-size: 32px;
+    color: #FFFFFF;
+}
+
+.title-product {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #BFBFBF;
+}
+
+.value-product {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #BFBFBF;
+}
+
+/* -------------------||IMG||------------------- */
+
+.img-login {
+    width: 60%;
+}
+
+.pet-store-img {
+    width: 200px;
+    height: 237px;
+}
+
+/* -------------------||RESPONSIVE||------------------- */
+
+@media (max-width : 1024px) {
+    /*||LOGIN||*/
+    .img-login {
+        display: none;
+    }
+
+    /*||STORE||*/
+    .welcome-message {
+        display: none;
+    }
+
+    .header-store {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .title-search-wrap {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .product-list {
+        flex-direction: column;
+        flex-wrap: unset;
+    }
+
+    .product-item {
+        width: 90%;
+    }
+}
+
+@media (max-width : 400px) {
+    .input-font {
+        width: 100px;
+    }
+}
